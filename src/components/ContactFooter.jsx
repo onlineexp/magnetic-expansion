@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowRight, Mail, MapPin } from 'lucide-react'
 
 const FOOTER_LINKS = {
   Services: [
@@ -101,10 +101,6 @@ export default function ContactFooter() {
               <li className="flex items-center gap-2.5">
                 <Mail className="h-4 w-4 flex-shrink-0 text-ember" />
                 hello@magneticexpansion.com
-              </li>
-              <li className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 flex-shrink-0 text-ember" />
-                (555) 010-2024
               </li>
               <li className="flex items-start gap-2.5">
                 <MapPin className="mt-0.5 h-4 w-4 flex-shrink-0 text-ember" />
