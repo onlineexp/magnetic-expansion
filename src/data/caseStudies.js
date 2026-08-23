@@ -1,0 +1,151 @@
+export const CASE_STUDIES = {
+  'harborview-dental': {
+    id: 'harborview-dental',
+    slug: 'harborview-dental',
+    name: 'Harborview Dental',
+    category: 'Healthcare',
+    tagline: 'Local dental practice grew patient bookings 142% in first 6 months',
+    result: '+142% booking requests',
+    challenge:
+      'Harborview Dental had an outdated website that ranked nowhere for local searches. Their competition was eating their lunch on Google Maps, and they were getting maybe 2-3 new patient calls a month.',
+    solution: [
+      'Rebuilt their entire site from scratch with a focus on local patient conversion',
+      'Optimized Google Business Profile and implemented local SEO strategy',
+      'Added easy online appointment booking directly on the site',
+      'Created blog content targeting local dental search terms',
+    ],
+    results: [
+      '142% increase in booking request form submissions',
+      'Ranked #1 for "dentist near me" in their zip code within 90 days',
+      'Average appointment booked online every other day (up from zero)',
+      'Increased website traffic by 340% year-over-year',
+    ],
+    timeline: '3 weeks build + 6 months optimization',
+    services: ['Custom Website Design', 'Local SEO Optimization', 'Maintenance & Support'],
+  },
+  'ridgeline-roofing': {
+    id: 'ridgeline-roofing',
+    slug: 'ridgeline-roofing',
+    name: 'Ridgeline Roofing Co.',
+    category: 'Home Services',
+    tagline: 'Roofing contractor achieved map-pack domination in 60 days',
+    result: '#1 map-pack ranking in 60 days',
+    challenge:
+      "Ridgeline was a solid, well-reviewed roofing company, but their online presence was nearly invisible. They were not showing up on Google Maps, had zero website SEO, and lost jobs to competitors with minimal online credibility.",
+    solution: [
+      'Designed and built a professional site showcasing their best work',
+      'Aggressive Google Business Profile optimization and local citation building',
+      'Implemented location-based SEO targeting their entire service area',
+      'Added service-specific landing pages (roof repair, replacement, etc.)',
+    ],
+    results: [
+      'Ranked in Google Maps top 3 within 60 days (often #1)',
+      'Website became their primary lead source (60% of new jobs)',
+      'Increased job inquiries by 215%',
+      'Average project value increased by $4,200 due to better-qualified leads',
+    ],
+    timeline: '3 weeks build + 2 months SEO sprint',
+    services: ['Custom Website Design', 'Local SEO Optimization'],
+  },
+  'willow-oak-bakery': {
+    id: 'willow-oak-bakery',
+    slug: 'willow-oak-bakery',
+    name: 'Willow & Oak Bakery',
+    category: 'Retail',
+    tagline: 'Neighborhood bakery tripled online order volume with a fresh digital presence',
+    result: '3.1x online order volume',
+    challenge:
+      'A beloved local bakery was relying almost entirely on walk-in traffic. They had no online ordering, no web presence, and were losing customers to bigger chains with convenience.',
+    solution: [
+      'Built a beautiful site that showcased their products and story',
+      'Integrated online ordering system for pre-orders and custom cakes',
+      'Set up local SEO to capture searches for "bakery near me"',
+      'Created social media integration to drive traffic from Instagram and Facebook',
+    ],
+    results: [
+      '310% increase in online orders within 4 months',
+      'Pre-orders now represent 25% of weekly revenue',
+      'Custom cake orders (high-margin) increased 180%',
+      'Organic search traffic drove 45% of all website visits',
+    ],
+    timeline: '4 weeks build + 3 months growth',
+    services: ['Custom Website Design', 'Local SEO Optimization', 'Maintenance & Support'],
+  },
+  'ironclad-auto-repair': {
+    id: 'ironclad-auto-repair',
+    slug: 'ironclad-auto-repair',
+    name: 'Ironclad Auto Repair',
+    category: 'Automotive',
+    tagline: 'Independent repair shop increased quote requests 87% and streamlined operations',
+    result: '+87% quote form submissions',
+    challenge:
+      'Ironclad was a trusted, honest auto repair shop but had a dated website that did not inspire confidence. Potential customers were choosing franchises over them due to perceived professionalism online.',
+    solution: [
+      'Redesigned their site to communicate trustworthiness and expertise',
+      'Added detailed service pages and transparent pricing',
+      'Implemented quote request form with automated follow-up emails',
+      'Built local SEO to compete with bigger chains in their market',
+    ],
+    results: [
+      '87% increase in quote request submissions',
+      'Average job value increased $350 (better-qualified leads)',
+      'Website now handles 30% of their customer intake',
+      'Review generation workflow resulted in 4.9/5 average rating',
+    ],
+    timeline: '3 weeks redesign + ongoing optimization',
+    services: ['Custom Website Design', 'Local SEO Optimization', 'Maintenance & Support'],
+  },
+  'bright-path-pediatrics': {
+    id: 'bright-path-pediatrics',
+    slug: 'bright-path-pediatrics',
+    name: 'Bright Path Pediatrics',
+    category: 'Healthcare',
+    tagline: 'Medical practice achieved 99.9% uptime with zero downtime issues',
+    result: '99.9% uptime, zero downtime',
+    challenge:
+      'A growing pediatric practice needed a rock-solid web presence they could rely on. Downtime = missed appointments and frustrated patients. They needed someone who would actually be available when things broke.',
+    solution: [
+      'Built a fast, secure site optimized for mobile patient access',
+      'Implemented comprehensive uptime monitoring and security',
+      'Set up automated backups and disaster recovery',
+      'Provided 24/7 priority support via email and phone',
+    ],
+    results: [
+      '99.9% uptime over 12 months (industry standard)',
+      'Zero unplanned downtime incidents',
+      'Page load time improved 65% over previous site',
+      'Patient portal adoption rate: 78%',
+    ],
+    timeline: '4 weeks build + ongoing 24/7 maintenance',
+    services: ['Custom Website Design', 'Website Maintenance & Support'],
+  },
+  'summit-fitness-studio': {
+    id: 'summit-fitness-studio',
+    slug: 'summit-fitness-studio',
+    name: 'Summit Fitness Studio',
+    category: 'Fitness',
+    tagline: 'Boutique fitness studio grew class sign-ups 210% with a conversion-focused redesign',
+    result: '+210% class sign-ups',
+    challenge:
+      'Summit Fitness had a generic website that did not capture the energy and community of their studio. They were competing with big-box gyms and needed to stand out. Most visitors were leaving without signing up for a class.',
+    solution: [
+      'Redesigned with focus on class discovery and easy sign-up',
+      'Built instructor bios and class schedule with live availability',
+      'Added video testimonials from members',
+      'Implemented local SEO targeting fitness searches in their neighborhood',
+      'Created retargeting ads to bring back abandoned visitors',
+    ],
+    results: [
+      '210% increase in online class sign-ups',
+      'Monthly member acquisition doubled',
+      'Average session page time increased 240%',
+      'Conversion rate improved from 1.2% to 3.8%',
+      'Referral member rate increased 165%',
+    ],
+    timeline: '4 weeks build + 3 months optimization',
+    services: ['Custom Website Design', 'Local SEO Optimization'],
+  },
+}
+
+export const getCaseStudyBySlug = (slug) => CASE_STUDIES[slug]
+export const getAllCaseStudies = () => Object.values(CASE_STUDIES)
