@@ -8,6 +8,7 @@ import Testimonials from './components/Testimonials.jsx'
 import FAQ from './components/FAQ.jsx'
 import ContactFooter from './components/ContactFooter.jsx'
 import CaseStudy from './pages/CaseStudy.jsx'
+import About from './pages/About.jsx'
 
 function HomePage() {
   return (
@@ -32,6 +33,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/case-study/:slug" element={<CaseStudy />} />
+        <Route path="/about" element={<About />} />
       </Routes>
     </BrowserRouter>
   )
