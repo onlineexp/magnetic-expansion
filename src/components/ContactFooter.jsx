@@ -112,8 +112,11 @@ export default function ContactFooter() {
       </div>
 
       <div className="section flex flex-col items-center justify-between gap-4 border-t border-white/10 py-8 text-xs text-white/35 sm:flex-row">
-        <p>© {new Date().getFullYear()} Magnetic Expansion. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Magnetic Expansion, owned and operated by Kunal Dey. All rights reserved.</p>
         <div className="flex gap-6">
+          <a href="/about" className="transition-colors hover:text-white/60">
+            About
+          </a>
           <a href="#" className="transition-colors hover:text-white/60">
             Privacy Policy
           </a>
